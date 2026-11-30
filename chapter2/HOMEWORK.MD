@@ -1,4 +1,40 @@
-cours pour t’aider à préparer ton examen.
+
+oici la réponse complète de ton exercice. Tu dois connaître les 7 couches OSI de haut en bas, avec leur nom PDU.
+
+Les 7 couches OSI et leurs PDU
+
+N°	Couche (Layer)	PDU
+7	Application	Data
+6	Presentation	Data
+5	Session	Data
+4	Transport	Segment
+3	Network	Packet
+2	Data Link	Frame
+1	Physical	Bits
+
+En français
+
+•⁠  ⁠Application = Application
+•⁠  ⁠Presentation = Présentation
+•⁠  ⁠Session = Session
+•⁠  ⁠Transport = Transport
+•⁠  ⁠Network = Réseau
+•⁠  ⁠Data Link = Liaison de données
+•⁠  ⁠Physical = Physique
+
+Astuce pour mémoriser les PDU :
+
+•⁠  ⁠Layers 7, 6, 5 = Data
+•⁠  ⁠Layer 4 = Segment
+•⁠  ⁠Layer 3 = Packet
+•⁠  ⁠Layer 2 = Frame
+•⁠  ⁠Layer 1 = Bits
+
+À retenir pour ton examen
+
+Data → Segment → Packet → Frame → Bits
+
+C’est l’ordre des PDU quand les données descendent les couches OSI.cours pour t’aider à préparer ton examen.
 
 PART 1: QUESTIONS AND ANSWERS
 
