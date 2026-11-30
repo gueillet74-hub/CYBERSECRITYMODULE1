@@ -133,6 +133,90 @@ Conseil pour ton examen : Apprends surtout les 10 questions de la première part
 
 
 
+
+TEP 1 – Run Exercise 2.1
+Application chosen: WhatsApp
+
+1. How do you interact with it?
+I use WhatsApp to send messages, make voice calls and video calls.
+J'utilise WhatsApp pour envoyer des messages et faire des appels.
+
+2. Does it use compression/encryption?
+Yes. WhatsApp uses encryption to protect messages and calls. It also compresses some media files.
+Oui, WhatsApp utilise le chiffrement pour protéger les messages et les appels.
+
+3. Is it simplex, half-duplex, or full-duplex?
+Full-duplex. Both people can communicate at the same time.
+Les deux personnes peuvent communiquer en même temps.
+
+4. Which transport protocol does it use?
+WhatsApp uses network transport protocols, including TCP.
+Il utilise notamment TCP pour transporter les données.
+
+5. What's your IP address?
+My IP address is the IP address assigned to my device by my network.
+C'est l'adresse IP attribuée à mon appareil.
+
+6. How are you connected – wired or wireless?
+Wireless (Wi-Fi).
+Je suis connecté par Wi-Fi.
+
+STEP 2 – Draw the OSI stack from memory
+Voici les 7 couches OSI, dans le bon ordre :
+7
+
+Application
+
+Applications
+
+
+6
+
+Presentation
+
+Format et chiffrement
+
+
+5
+
+Session
+
+Gestion des sessions
+
+
+4
+
+Transport
+
+TCP / UDP
+
+
+3
+
+Network
+
+IP address
+
+
+2
+
+Data Link
+
+Adresse MAC
+
+
+1
+
+Physical
+
+Câbles et signaux
+
+
+
+
+
+
+
 ep 4: Diagram the Three-Way Handshake
 
 TCP Three-Way Handshake
@@ -160,3 +244,5 @@ Remember:
 •⁠  ⁠Layer 7 = Application
 
 The other problems in Step 5 are cut off in your photo. Send me the bottom part so I can answer them in English.
+
+
