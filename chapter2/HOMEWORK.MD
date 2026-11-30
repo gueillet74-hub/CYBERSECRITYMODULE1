@@ -130,3 +130,33 @@ Three segments before acknowledgment (simplified example).
 Measures window size in bytes.
 
 Conseil pour ton examen : Apprends surtout les 10 questions de la première partie et les réponses du True or False. Elles couvrent les notions essentielles de ta page de cours.
+
+
+
+ep 4: Diagram the Three-Way Handshake
+
+TCP Three-Way Handshake
+
+1.⁠ ⁠SYN: Host A (my computer) sends a connection request to Host B (website server).
+
+2.⁠ ⁠SYN-ACK: Host B receives the request and sends a response to Host A.
+
+3.⁠ ⁠ACK: Host A confirms the connection.
+
+Result: The TCP connection is established.
+
+Step 5: Which Layer Broke?
+
+(a) A cable is unplugged → Layer 1: Physical Layer.
+
+Remember:
+
+•⁠  ⁠Layer 1 = Physical
+•⁠  ⁠Layer 2 = Data Link
+•⁠  ⁠Layer 3 = Network
+•⁠  ⁠Layer 4 = Transport
+•⁠  ⁠Layer 5 = Session
+•⁠  ⁠Layer 6 = Presentation
+•⁠  ⁠Layer 7 = Application
+
+The other problems in Step 5 are cut off in your photo. Send me the bottom part so I can answer them in English.
