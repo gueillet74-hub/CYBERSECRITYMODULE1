@@ -65,3 +65,65 @@ Pin	Wire color
 •⁠  ⁠Pins qui ne changent pas : 4, 5, 7, 8.
 •⁠  ⁠Straight-through : même standard aux deux extrémités.
 •⁠  ⁠Crossover : T568A d’un côté et T568B de l’autre
+
+
+
+
+
+Step 3: Exercise 3.2
+
+The Ethernet cable is wired using the T568B standard on both ends.
+
+The wire order is:
+
+1.⁠ ⁠White/Green
+2.⁠ ⁠Green
+3.⁠ ⁠White/Orange
+4.⁠ ⁠Blue
+5.⁠ ⁠White/Blue
+6.⁠ ⁠Orange
+7.⁠ ⁠White/Brown
+8.⁠ ⁠Brown
+
+It is a straight-through cable because both ends use the same wiring standard.
+
+Note : c’est un exemple. Pour répondre exactement, il faut regarder ton propre câble.
+
+STEP 4 — Justify every cable in a small network
+
+Objectif : Choisir le bon câble entre chaque appareil.
+
+Le schéma de ton exercice :
+
+Réponses en anglais (à écrire)
+
+Step 4: Justify every cable in a small network
+
+1.⁠ ⁠Laptop → Switch: Straight-through cable.
+    A laptop and a switch are different types of devices.
+2.⁠ ⁠Switch → Second Switch: Crossover cable.
+    Both devices are switches.
+3.⁠ ⁠Second Switch → Router: Straight-through cable.
+    A switch and a router are different types of devices.
+4.⁠ ⁠Router → ISP Modem: Straight-through cable.
+    A router and a modem are different types of devices.
+
+A rolled cable is used for a console connection, not for these normal Ethernet links.
+
+
+
+
+
+
+B. Plenum-rated cable
+
+Explanation:
+
+A plenum-rated cable is designed for use in air-return spaces above office drop ceilings. It meets special fire-safety requirements and helps reduce smoke and harmful fumes in case of fire.
+
+Question 4
+
+I can see these options:
+
+•⁠  ⁠C. Crossover cable
+•⁠  ⁠D. T1 crossover cabl
