@@ -1,4 +1,4 @@
-1.⁠ ⁠Exercise 6.1 – Ports and Connections
+1.⁠ ⁠Exercise 7
 
 Ports allow applications to communicate over a network.
 
