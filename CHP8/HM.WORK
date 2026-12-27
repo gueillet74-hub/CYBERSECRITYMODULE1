@@ -1,0 +1,88 @@
+Step 1 – Subnet 192.168.50.0/28
+
+Given:
+
+•⁠  ⁠Network address: 192.168.50.0
+•⁠  ⁠CIDR: /28
+
+Question	Answer
+Subnet mask	255.255.255.240
+Block size	16
+Total IP addresses	16
+Usable IP addresses	14
+Network address	192.168.50.0
+First usable IP	192.168.50.1
+Last usable IP	192.168.50.14
+Broadcast address	192.168.50.15
+
+Explanation: The block size is 256 − 240 = 16.
+
+Step 2 – Four-step ping sequence
+
+Open Command Prompt (Windows) or Terminal (Mac/Linux).
+
+Use this command:
+
+ping 8.8.8.8
+
+Purpose: To test network connectivity and check whether a device can reach another IP address.
+
+The exact four tests must be confirmed from your course instructions.
+
+Step 3 – Identify your NAT type
+
+NAT means Network Address Translation.
+
+NAT allows multiple private devices to share a public IP address when accessing the internet.
+
+You need:
+
+•⁠  ⁠Private IP address.
+•⁠  ⁠Public IP address.
+
+Purpose: To identify how your private network connects to the internet.
+
+Step 4 – Find the mask
+
+CIDR	Subnet mask
+/24	255.255.255.0
+/25	255.255.255.128
+/26	255.255.255.192
+/27	255.255.255.224
+/28	255.255.255.240
+/29	255.255.255.248
+/30	255.255.255.252
+
+Explanation: A subnet mask identifies the network portion and the host portion of an IP address.
+
+Step 5 – Design a VLSM plan
+
+VLSM means Variable Length Subnet Mask.
+
+VLSM allows us to create different subnet sizes within the same network.
+
+Example:
+
+Department	Required hosts	CIDR
+Department A	100	/25
+Department B	50	/26
+Department C	25	/27
+Department D	10	/28
+
+Explanation: VLSM helps us use IP addresses efficiently and reduce address waste.
+
+Note: This is an example, not the final answer to your specific exercise.
+
+Step 6 – Subnet a Class B /20
+
+Given: 172.16.0.0/20
+
+Question	Answer
+Subnet mask	255.255.240.0
+Block size	16
+Total IP addresses	4,096
+Usable IP addresses	4,094
+Network address	172.16.0.0
+First usable IP	172.16.0.1
+Last usable IP	172.16.15.254
+Broadcast address	172.16.15.255
