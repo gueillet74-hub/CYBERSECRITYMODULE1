@@ -1,0 +1,137 @@
+G
+
+Practical Exercises – Steps 1 to 6
+
+Here are the six steps in English, with answers and simple explanations. You can use these notes for your assignment.
+
+Step 1 – Trace Frame vs. Packet by Hand
+
+Answer:
+
+A router receives an Ethernet frame, removes the Ethernet header and trailer, and checks the destination IP address.
+
+The router then:
+
+•⁠  ⁠Reads the destination IP address.
+•⁠  ⁠Checks its routing table.
+•⁠  ⁠Selects the best route.
+•⁠  ⁠Creates a new Ethernet frame for the next hop.
+•⁠  ⁠Forwards the packet.
+
+Explanation:
+
+•⁠  ⁠A frame operates at Layer 2 (Data Link).
+•⁠  ⁠A packet operates at Layer 3 (Network).
+•⁠  ⁠The Ethernet frame changes at each router.
+•⁠  ⁠The IP packet is forwarded, although some fields, such as TTL, change.
+
+Conclusion: A router rebuilds the frame before forwarding the packet.
+
+Step 2 – Read Your Own Routing Table
+
+Answer:
+
+A routing table contains information about where network traffic should go.
+
+On Windows, open Command Prompt and type:
+
+route print
+
+On Mac or Linux, open Terminal and type:
+
+netstat -rn
+
+You can also use:
+
+ip route
+
+Important information:
+
+•⁠  ⁠Destination network
+•⁠  ⁠Gateway
+•⁠  ⁠Network interface
+•⁠  ⁠Metric
+
+Conclusion: A routing table helps a computer decide where to send network traffic.
+
+Step 3 – Trace a Real Route, Hop by Hop
+
+Answer:
+
+Traceroute is a network troubleshooting tool that shows the routers (hops) that traffic passes through to reach a destination.
+
+On Windows:
+
+tracert 8.8.8.8
+
+On Mac or Linux:
+
+traceroute 8.8.8.8
+
+Explanation:
+
+•⁠  ⁠Each hop represents a router along the route.
+•⁠  ⁠Each router forwards traffic to the next hop.
+•⁠  ⁠The destination is the final endpoint.
+•⁠  ⁠Some routers may not respond to traceroute.
+
+Conclusion: Traceroute helps us understand the path that data follows across a network.
+
+Step 4 – Subnet-and-Route Lookup, a New Address
+
+Answer:
+
+Subnetting divides a large network into smaller networks.
+
+To find the correct route, we need to:
+
+•⁠  ⁠Identify the IP address.
+•⁠  ⁠Identify the subnet mask.
+•⁠  ⁠Calculate the network address.
+•⁠  ⁠Identify the destination network.
+•⁠  ⁠Check the routing table.
+•⁠  ⁠Select the best matching route.
+
+Conclusion: Subnetting helps identify the correct network, while routing helps forward packets to their destination.
+
+Important: The exact IP address for this exercise is not visible in your photo.
+
+Step 5 – Cisco Packet Tracer Routing Lab
+
+Answer:
+
+Cisco Packet Tracer is a network simulation tool used to practise configuring routers and switches.
+
+The basic process is:
+
+•⁠  ⁠Open Cisco Packet Tracer.
+•⁠  ⁠Add routers and computers.
+•⁠  ⁠Connect the devices.
+•⁠  ⁠Configure IP addresses.
+•⁠  ⁠Configure routing.
+•⁠  ⁠Test the connection using the ping command.
+
+Example command:
+
+ping 192.168.1.1
+
+Conclusion: Cisco Packet Tracer allows us to practise routing in a simulated network before working with real equipment.
+
+Step 6 – Feel the Cost of Static Routing (Optional)
+
+Answer:
+
+Static routing is a method where a network administrator manually configures routes on a router.
+
+Advantages:
+
+•⁠  ⁠Easy to understand.
+•⁠  ⁠Gives the administrator control.
+•⁠  ⁠Does not require routing protocol updates.
+
+Disadvantages:
+
+•⁠  ⁠Requires manual configuration.
+•⁠  ⁠Takes time in large networks.
+•⁠  ⁠Changes must be updated manually.
+•⁠  ⁠Can cause mistakes if routes are configured incorrectly.
