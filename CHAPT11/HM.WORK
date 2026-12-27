@@ -1,0 +1,136 @@
+
+Step 1 – A Management IP (SVI)
+
+Answer:
+
+A switch does not need an IP address on every physical port. A management IP address is configured on an SVI (Switch Virtual Interface).
+
+An SVI allows an administrator to manage a switch remotely.
+
+Cisco commands:
+
+enable
+configure terminal
+interface vlan 1
+ip address 192.168.1.2 255.255.255.0
+no shutdown
+exit
+
+Configure the default gateway:
+
+ip default-gateway 192.168.1.1
+
+Conclusion: A management IP address allows administrators to access and manage a switch remotely.
+
+Step 2 – Forward, Flood or Filter
+
+Answer:
+
+A switch uses its MAC address table to decide what to do with incoming frames.
+
+There are three main actions:
+
+•⁠  ⁠Forward: Send the frame to the correct port when the destination MAC address is known.
+•⁠  ⁠Flood: Send the frame to all ports in the same VLAN, except the incoming port, when the destination MAC address is unknown.
+•⁠  ⁠Filter: Do not forward the frame when the destination is on the same port where it arrived.
+
+Conclusion: A switch uses MAC addresses to decide whether to forward, flood or filter frames.
+
+Step 3 – Create VLANs and a Trunk
+
+Answer:
+
+A VLAN (Virtual Local Area Network) divides a physical network into separate logical networks.
+
+A VLAN creates a separate broadcast domain.
+
+Cisco commands to create VLANs:
+
+enable
+configure terminal
+vlan 10
+name SALES
+exit
+vlan 20
+name IT
+exit
+
+Assign a port to VLAN 10:
+
+interface fastethernet 0/1
+switchport mode access
+switchport access vlan 10
+
+Configure a trunk port:
+
+interface gigabitethernet 0/1
+switchport mode trunk
+
+Conclusion: VLANs separate network traffic, while trunk ports carry traffic from multiple VLANs between switches.
+
+Step 4 – Spanning Tree Protocol (STP)
+
+Answer:
+
+STP (Spanning Tree Protocol) prevents switching loops in a network.
+
+It selects a Root Bridge and determines which ports should forward or block traffic.
+
+Important concepts:
+
+•⁠  ⁠Root Bridge: The main reference switch in the STP topology.
+•⁠  ⁠Root Port: The best path towards the Root Bridge.
+•⁠  ⁠Designated Port: The port responsible for forwarding traffic on a network segment.
+•⁠  ⁠Blocking Port: A port that prevents a switching loop.
+
+Cisco command:
+
+show spanning-tree
+
+Conclusion: STP prevents network loops and keeps the switching network stable.
+
+Step 5 – Port Security
+
+Answer:
+
+Port Security is a switch security feature that controls which MAC addresses can connect to a switch port.
+
+It helps prevent unauthorized devices from accessing the network.
+
+Cisco commands:
+
+enable
+configure terminal
+interface fastethernet 0/1
+switchport mode access
+switchport port-security
+switchport port-security maximum 1
+switchport port-security mac-address sticky
+
+Check port security:
+
+show port-security
+
+Conclusion: Port Security protects a network by limiting which devices can connect through a switch port.
+
+Step 6 – VLAN Hopping
+
+Answer:
+
+VLAN hopping is a network attack in which an unauthorized device attempts to access traffic belonging to another VLAN.
+
+To help prevent VLAN hopping:
+
+•⁠  ⁠Configure unused ports as access ports.
+•⁠  ⁠Disable unused switch ports.
+•⁠  ⁠Avoid using VLAN 1 for normal user traffic.
+•⁠  ⁠Disable Dynamic Trunking Protocol (DTP) where appropriate.
+•⁠  ⁠Use an unused native VLAN on trunk links.
+
+Cisco commands to secure an unused port:
+
+enable
+configure terminal
+interface fastethernet 0/10
+switchport mode access
+shutdown
