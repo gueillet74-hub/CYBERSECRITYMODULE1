@@ -1,0 +1,122 @@
+Step 1 – Route Selection by Hand
+
+Answer:
+
+Routers select the best route using three main rules:
+
+•⁠  ⁠Longest Prefix Match – The most specific route is selected first.
+•⁠  ⁠Administrative Distance (AD) – If routes have the same prefix, the route with the lowest AD is preferred.
+•⁠  ⁠Metric – If routes come from the same routing protocol, the route with the lowest metric is preferred.
+
+Example:
+
+If a router has:
+
+•⁠  ⁠192.168.1.0/24
+•⁠  ⁠192.168.1.0/25
+
+The router selects /25 because it is more specific.
+
+Conclusion: The longest prefix is checked first, followed by AD and metric.
+
+Step 2 – Build the Lab: A Static Route and a Default Route
+
+Answer:
+
+A static route is manually configured by a network administrator.
+
+A default route is used when the router does not have a more specific route to the destination.
+
+Cisco commands:
+
+ip route 192.168.2.0 255.255.255.0 192.168.1.2
+
+This creates a static route to network 192.168.2.0.
+
+Default route:
+
+ip route 0.0.0.0 0.0.0.0 192.168.1.1
+
+Conclusion: Static routes provide a specific path, while a default route provides a path for unknown destinations.
+
+Step 3 – Replace the Static Routes with EIGRP
+
+Answer:
+
+EIGRP (Enhanced Interior Gateway Routing Protocol) is a dynamic routing protocol.
+
+It automatically learns routes from other routers and updates the routing table when network changes occur.
+
+Cisco commands (example):
+
+router eigrp 100
+network 192.168.1.0
+no auto-summary
+
+To check the routing table:
+
+show ip route
+
+Important:
+
+•⁠  ⁠EIGRP internal Administrative Distance = 90.
+•⁠  ⁠EIGRP external Administrative Distance = 170.
+
+Conclusion: EIGRP automatically learns routes and helps routers communicate without manually entering every route.
+
+Step 4 – Add OSPF Without Removing EIGRP
+
+Answer:
+
+OSPF (Open Shortest Path First) is another dynamic routing protocol.
+
+We can configure OSPF while EIGRP is still running.
+
+Cisco commands (example):
+
+router ospf 1
+network 192.168.1.0 0.0.0.255 area 0
+
+Important:
+
+•⁠  ⁠EIGRP internal AD = 90.
+•⁠  ⁠OSPF AD = 110.
+
+If both protocols advertise the same destination network, EIGRP is preferred because it has the lower Administrative Distance.
+
+Conclusion: The router uses Administrative Distance to choose between routes learned from different routing protocols.
+
+Step 5 – Static Beats Both; A Floating Static Doesn’t
+
+Answer:
+
+A static route normally has an Administrative Distance of 1.
+
+This is lower than:
+
+•⁠  ⁠EIGRP = 90.
+•⁠  ⁠OSPF = 110.
+
+Therefore, a normal static route is preferred over both protocols when they advertise the same destination prefix.
+
+A floating static route has a higher Administrative Distance, so it can act as a backup route.
+
+Cisco command (example):
+
+ip route 192.168.2.0 255.255.255.0 192.168.1.2 200
+
+Here, 200 is the Administrative Distance.
+
+Conclusion: A floating static route is used as a backup when the preferred route becomes unavailable.
+
+Step 6 – Dual Stack on Your Own Machine
+
+Answer:
+
+Dual stack is a networking method that allows a device to use IPv4 and IPv6 at the same time.
+
+There are three main IPv4/IPv6 coexistence methods:
+
+•⁠  ⁠Dual Stack: IPv4 and IPv6 operate together on the same network.
+•⁠  ⁠Tunneling: IPv6 traffic can travel through an IPv4 network using a tunnel.
+•⁠  ⁠Translation: NAT64 allows IPv6 devices to communicate with IPv4 devices
