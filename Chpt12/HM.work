@@ -1,0 +1,77 @@
+
+1.⁠ ⁠Identify a standard from its spec sheet
+
+Answer:
+
+A Wi-Fi standard can be identified by checking its frequency, speed, and channel width.
+
+Examples:
+
+•⁠  ⁠802.11n – Wi-Fi 4.
+•⁠  ⁠802.11ac – Wi-Fi 5.
+•⁠  ⁠802.11ax – Wi-Fi 6.
+•⁠  ⁠802.11be – Wi-Fi 7.
+
+The specifications help us identify the correct Wi-Fi standard.
+
+2.⁠ ⁠Create pairs of channels for overlap
+
+Answer:
+
+For 2.4 GHz Wi-Fi, channels 1, 6, and 11 are commonly used because they do not overlap with each other.
+
+•⁠  ⁠Channel 1
+•⁠  ⁠Channel 6
+•⁠  ⁠Channel 11
+
+Using these channels helps reduce interference between access points.
+
+3.⁠ ⁠Choose PSK or Enterprise
+
+Answer:
+
+•⁠  ⁠PSK (Personal): Uses one shared Wi-Fi password. It is suitable for homes and small businesses.
+•⁠  ⁠Enterprise: Uses individual usernames and passwords. It is suitable for large businesses and organizations.
+
+My choice: Enterprise, because it provides better access control for a company.
+
+4.⁠ ⁠Run a Wi-Fi analyzer on your own network
+
+Answer:
+
+A Wi-Fi analyzer is a tool used to check wireless networks.
+
+It helps identify:
+
+•⁠  ⁠Wi-Fi signal strength.
+•⁠  ⁠Channel interference.
+•⁠  ⁠Network names (SSID).
+•⁠  ⁠Security standards.
+•⁠  ⁠Channel overlap.
+
+It helps improve Wi-Fi performance and reduce interference.
+
+5.⁠ ⁠Design an AP deployment for a 3-floor office
+
+Answer:
+
+I would install access points on all three floors.
+
+•⁠  ⁠Floor 1: Install two access points.
+•⁠  ⁠Floor 2: Install two access points.
+•⁠  ⁠Floor 3: Install two access points.
+
+Each access point should use a suitable channel to reduce interference.
+
+I would also place the access points in central locations to provide good Wi-Fi coverage.
+
+6.⁠ ⁠Troubleshoot five wireless complaints
+
+Answer:
+
+Wireless complaint	Possible solution
+1.⁠ ⁠Slow Wi-Fi	Check network traffic and interference.
+2.⁠ ⁠Weak Wi-Fi signal	Move closer to the access point.
+3.⁠ ⁠Cannot connect to Wi-Fi	Check the password and security settings.
+4.⁠ ⁠Wi-Fi keeps disconnecting	Check the access point and signal strength.
+5.⁠ ⁠No internet connection	Check the router and interne
