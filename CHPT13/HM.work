@@ -1,0 +1,49 @@
+Step 1 – Remote Desktop (RDP)
+
+Answer:
+
+Remote Desktop Protocol (RDP) allows a user to connect to and control another computer remotely.
+
+RDP requires:
+
+•⁠  ⁠Host computer.
+•⁠  ⁠Client computer.
+•⁠  ⁠IP address.
+•⁠  ⁠Username and password.
+•⁠  ⁠TCP port 3389.
+
+RDP is an in-band management method because it uses the network to connect to another computer.
+
+Step 2 – One Router, Three Ways (Packet Tracer)
+
+Answer:
+
+There are three ways to manage a router:
+
+•⁠  ⁠SSH (Secure Shell): Provides a secure, encrypted connection to the router.
+•⁠  ⁠Telnet: Allows remote access but does not encrypt information.
+•⁠  ⁠Console: Provides direct physical access to the router using a console cable. It is an out-of-band method.
+
+Step 3 – Match the Method to the Scenario
+
+Answer:
+
+•⁠  ⁠SSH: Used for secure remote management.
+•⁠  ⁠Telnet: Used for remote management without encryption.
+•⁠  ⁠Console: Used for direct management when network access is unavailable.
+
+SSH is the best choice for secure remote management.
+
+Step 4 – Place a Jump Box on Paper
+
+Answer:
+
+A jump box is a dedicated computer used to access and manage other devices securely.
+
+It acts as an intermediate system between an administrator and network devices.
+
+Example:
+
+Administrator → Jump Box → Router or Switch.
+
+It improves security by controlling and monitoring administrative access.
