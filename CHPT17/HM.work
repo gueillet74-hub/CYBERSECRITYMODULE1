@@ -1,0 +1,34 @@
+1.⁠ ⁠Explore cloud services (Book Exercise 17.1).
+
+•⁠  ⁠Open a real cloud provider’s console.
+•⁠  ⁠Explore the available cloud services.
+•⁠  ⁠Understand what each service does.
+
+2.⁠ ⁠Redo the VXLAN math for a smaller field.
+
+•⁠  ⁠Apply the VXLAN bit-field formula.
+•⁠  ⁠Calculate the number of available VXLAN network identifiers.
+•⁠  ⁠Understand how VXLAN supports large networks.
+
+3.⁠ ⁠Pick the gateway and NAT type.
+
+•⁠  ⁠Choose the correct gateway for a network.
+•⁠  ⁠Select the appropriate NAT type.
+•⁠  ⁠Match your choice to a real network requirement.
+
+4.⁠ ⁠Design a small VPC.
+
+•⁠  ⁠Create a small Virtual Private Cloud (VPC).
+•⁠  ⁠Understand how network components work together.
+•⁠  ⁠Turn Objective 1.3’s building blocks into a working design.
+
+5.⁠ ⁠Infrastructure as code and drift.
+
+•⁠  ⁠Understand infrastructure as code (IaC).
+•⁠  ⁠Learn about configuration drift.
+•⁠  ⁠Understand templates and source control.
+
+6.⁠ ⁠Match the model.
+
+•⁠  ⁠Identify the correct cloud model.
+•⁠  ⁠Answer scenario-based questions using the concepts from this chapter.
