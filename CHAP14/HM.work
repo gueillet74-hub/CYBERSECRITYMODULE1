@@ -1,0 +1,36 @@
+
+1.⁠ ⁠Capture a baseline on your own computer.
+
+•⁠  ⁠Record the normal performance of your computer.
+•⁠  ⁠Understand how your network works under normal conditions.
+
+2.⁠ ⁠Spot the anomalies.
+
+•⁠  ⁠Identify unusual network activity.
+•⁠  ⁠Find problems such as slow connections or unexpected traffic.
+
+3.⁠ ⁠Query a router with SNMP (Packet Tracer).
+
+•⁠  ⁠Use SNMP to monitor a router.
+•⁠  ⁠Collect information about network devices.
+
+4.⁠ ⁠Send router logs to a Syslog collector (Packet Tracer).
+
+•⁠  ⁠Configure the router to send its logs to a Syslog server.
+•⁠  ⁠Collect and monitor network events.
+
+5.⁠ ⁠Decide what a Syslog level captures.
+
+•⁠  ⁠Understand the different Syslog severity levels.
+•⁠  ⁠Identify which messages are recorded at each level.
+
+6.⁠ ⁠Pick the monitoring method.
+
+•⁠  ⁠Choose the most appropriate network monitoring method.
+
+Important concepts
+
+•⁠  ⁠SNMP: Simple Network Management Protocol. It monitors network devices and collects information.
+•⁠  ⁠Syslog: Collects and stores messages and events from network devices.
+•⁠  ⁠Baseline: A measurement of normal network performance.
+•⁠  ⁠Anomaly: Something unusual or unexpected in a network.
