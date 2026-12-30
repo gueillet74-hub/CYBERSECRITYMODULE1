@@ -1,0 +1,37 @@
+1.⁠ ⁠Design facilities and infrastructure (Book Exercise 16.1).
+
+•⁠  ⁠Choose the infrastructure for a data centre.
+•⁠  ⁠Consider UPS, generators, PDU, cooling, and fire suppression.
+•⁠  ⁠Make sure the facility meets the required standards.
+
+2.⁠ ⁠Check a rack’s power load.
+
+•⁠  ⁠Calculate the total power required by the equipment in a rack.
+•⁠  ⁠Check the power load before connecting equipment.
+
+3.⁠ ⁠Watch a gateway fail over (Packet Tracer).
+
+•⁠  ⁠Observe how an FHRP gateway works.
+•⁠  ⁠Understand how a backup gateway keeps the network running if the main gateway fails.
+
+4.⁠ ⁠Calculate MTTR and MTBF from a new log.
+
+•⁠  ⁠Calculate MTTR (Mean Time To Repair).
+•⁠  ⁠Calculate MTBF (Mean Time Between Failures).
+•⁠  ⁠Use the information from a new log.
+
+5.⁠ ⁠Work out RPO and RTO.
+
+•⁠  ⁠Calculate RPO (Recovery Point Objective).
+•⁠  ⁠Calculate RTO (Recovery Time Objective).
+•⁠  ⁠Understand how much data loss and downtime are acceptable.
+
+6.⁠ ⁠Choose a DR site.
+
+•⁠  ⁠Select the most suitable Disaster Recovery site.
+•⁠  ⁠Consider the location, cost, and recovery requirements.
+
+7.⁠ ⁠Name the approach or test.
+
+•⁠  ⁠Identify the correct disaster recovery approach or test.
+•⁠  ⁠Use the terminology from the exam.
