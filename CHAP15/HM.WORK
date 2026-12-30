@@ -1,0 +1,47 @@
+1.⁠ ⁠Diagram your own network (Book Exercise 15.2).
+
+•⁠  ⁠Create a diagram of your network.
+•⁠  ⁠Identify routers, switches, computers, and connections.
+
+2.⁠ ⁠Build an asset inventory and IPAM table.
+
+•⁠  ⁠Create a list of network devices.
+•⁠  ⁠Record their IP addresses and other important information.
+•⁠  ⁠IPAM means IP Address Management.
+
+3.⁠ ⁠Walk a new change through all 11 stages.
+
+•⁠  ⁠Understand the 11 stages of the network change management process.
+•⁠  ⁠Follow each stage when making a network change.
+
+4.⁠ ⁠Check a contract against Table 15.1.
+
+•⁠  ⁠Review a contract.
+•⁠  ⁠Compare it with the requirements in Table 15.1.
+
+5.⁠ ⁠Life-cycle and configuration decisions.
+
+•⁠  ⁠Understand the life cycle of network equipment.
+•⁠  ⁠Decide when equipment needs maintenance, replacement, or configuration changes.
+
+6.⁠ ⁠Plan a 42U rack.
+
+•⁠  ⁠Learn how to organize network equipment inside a 42U rack.
+•⁠  ⁠Plan where to install switches, routers, and other devices.
+
+Important concepts to remember
+
+Term	Meaning
+Network diagram	A drawing of network connections
+Asset inventory	A list of network equipment
+IPAM	IP Address Management
+SLA	Service Level Agreement
+Change management	Managing changes safely
+42U rack	A standard equipment rack with 42 rack units
+
+Important exam points
+
+•⁠  ⁠SLA: An agreement between a service provider and a customer about service quality.
+•⁠  ⁠IPAM: Helps manage and track IP addresses.
+•⁠  ⁠Asset inventory: Helps identify and manage network devices.
+•⁠  ⁠Change management: Helps prevent problems when changing a network.
